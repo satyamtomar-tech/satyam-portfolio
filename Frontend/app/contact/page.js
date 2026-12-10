@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { EMAIL } from "../data";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
+const API = const API = process.env.NEXT_PUBLIC_API_URL || "https://satyam-portfolio-backend.onrender.com";
 
 export default function Contact() {
   const [status, setStatus] = useState("");
